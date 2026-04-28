@@ -23,12 +23,12 @@ class Vehiculo(BaseModel):
 
 # Base de datos actualizada con los nuevos términos
 db_vehiculos = [
-    {"id": 1, "placa": "FVM-123", "modelo": "2024", "marca": "Renault", "estado": EstadoVehiculo.disponible},
-    {"id": 2, "placa": "GJK-456", "modelo": "2023", "marca": "Toyota", "estado": EstadoVehiculo.alquilado},
-    {"id": 3, "placa": "HTR-789", "modelo": "2022", "marca": "Mazda", "estado": EstadoVehiculo.disponible},
-    {"id": 4, "placa": "KLO-012", "modelo": "2024", "marca": "Chevrolet", "estado": EstadoVehiculo.disponible},
-    {"id": 5, "placa": "BVC-345", "modelo": "2021", "marca": "Nissan", "estado": EstadoVehiculo.alquilado},
-    {"id": 6, "placa": "ZXC-678", "modelo": "2023", "marca": "Suzuki", "estado": EstadoVehiculo.disponible},
+    {"id": 1, "placa": "FVM-123", "modelo": "2024", "marca": "Renault Logan", "estado": EstadoVehiculo.disponible},
+    {"id": 2, "placa": "GJK-456", "modelo": "2023", "marca": "Toyota Corolla", "estado": EstadoVehiculo.alquilado},
+    {"id": 3, "placa": "HTR-789", "modelo": "2022", "marca": "Mazda 3", "estado": EstadoVehiculo.disponible},
+    {"id": 4, "placa": "KLO-012", "modelo": "2024", "marca": "Chevrolet Silverado", "estado": EstadoVehiculo.disponible},
+    {"id": 5, "placa": "BVC-345", "modelo": "2021", "marca": "Nissan Sentra", "estado": EstadoVehiculo.alquilado},
+    {"id": 6, "placa": "ZXC-678", "modelo": "2023", "marca": "Suzuki Swift", "estado": EstadoVehiculo.disponible},
 ]
 
 @app.get("/vehiculos", response_model=List[Vehiculo], tags=["Consultas"])
